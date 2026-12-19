@@ -111,7 +111,7 @@ ATURAN WAJIB:
         "model": "openai/gpt-oss-120b",
         "messages": [{"role": "user", "content": prompt}],
         "temperature": 0.7,
-        "max_tokens": 500
+        "max_tokens": 1000
     }
 
     resp = requests.post(url, headers=headers, json=payload, timeout=30)
