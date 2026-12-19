@@ -1,0 +1,28 @@
+[
+  {
+    "id": "post_001_eclair_stroberi",
+    "produk": "Eclair Stroberi",
+    "pilar": "story_hotel",
+    "konteks_singkat": "Choux pastry lembut dengan krim putih manis-ringan, irisan stroberi segar, dan taburan bubuk stroberi. Biasa jadi sajian coffee break segar.",
+    "raw_images": [
+      "eclair_stroberi_01.jpg"
+    ],
+    "processed_images": [
+      "eclair_stroberi_01_ig.jpg"
+    ],
+    "crop_top_bottom_wa": true
+  },
+  {
+    "id": "post_002_pastel_kacang",
+    "produk": "Pastel Bumbu Kacang",
+    "pilar": "edukasi_bahan",
+    "konteks_singkat": "Kirim subuh ke hotel-hotel di Bogor & Sentul. Rahasia kulit pastel yang tetap renyah meski sudah dingin tanpa harus berminyak berlebihan.",
+    "raw_images": [
+      "pastel_01.jpg"
+    ],
+    "processed_images": [
+      "pastel_01_ig.jpg"
+    ],
+    "crop_top_bottom_wa": false
+  }
+]
