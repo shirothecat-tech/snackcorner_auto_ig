@@ -2,23 +2,16 @@ name: Auto Post Instagram Snack Corner
 
 on:
   schedule:
-    # 02:00 UTC = 09:00 WIB (setiap hari)
+    # 02:00 UTC = 09:00 WIB setiap hari
     - cron: '0 2 * * *'
   workflow_dispatch:
-    inputs:
-      dry_run:
-        description: 'Jalankan mode uji coba (tidak benar-benar posting ke IG)?'
-        required: true
-        type: boolean
-        default: false
 
 permissions:
   contents: write
 
 jobs:
-  publish-ig:
+  post-reel:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -29,24 +22,24 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: |
-          pip install --upgrade pip
-          pip install -r requirements.txt
+        run: pip install requests
 
-      - name: Run auto_ig_corner.py
+      - name: Run Auto IG Corner (Reels)
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          GITHUB_RAW_BASE_URL: ${{ secrets.RAW_BASE_URL }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          GITHUB_REPO: ${{ github.repository }}
+          GITHUB_BRANCH: ${{ github.ref_name }}
         run: python auto_ig_corner.py
 
-      - name: Commit and push updated posted_log.json
+      - name: Commit & Push posted_log.json
         run: |
-          git config --global user.name "github-actions[bot]"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add posted_log.json
+          git diff --staged --quiet || (git commit -m "chore: update posted_log.json" && git push)
+
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           if [ -f posted_log.json ]; then
             git add posted_log.json
