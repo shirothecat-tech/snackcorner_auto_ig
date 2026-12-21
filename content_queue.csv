@@ -1,3 +1,17 @@
-id,produk,pilar,konteks_singkat,images
-post_001,Eclair Stroberi,story_hotel,Choux pastry lembut dengan krim putih manis-ringan dan irisan stroberi segar. Biasa jadi sajian coffee break hotel. ,eclair_stroberi_01.jpeg 
-post_002,Martabak Mini,edukasi bahan,"Kirim subuh ke hotel Bogor & Sentul. Rahasia membuaty martabak manis suhu teflon yang pas, waktu istirahat adonan, serta takaran pengembang yang masuk di akhir",martabak_mini_02.jpeg
+id,produk,pilar,konteks_singkat,images,hook
+post_001,Eclair Stroberi,story_hotel,Choux pastry lembut dengan krim putih manis-ringan dan irisan stroberi segar. Biasa jadi sajian coffee break hotel. ,eclair_stroberi_01.jpeg ,
+post_002,Martabak Mini,edukasi bahan,"Kirim subuh ke hotel Bogor & Sentul. Rahasia membuaty martabak manis suhu teflon yang pas, waktu istirahat adonan, serta takaran pengembang yang masuk di akhir",martabak_mini_02.jpeg,
+post_003,Makaroni panggang,story_hotel,makaroni panggang dan kpoi adalah paduan sempurna breakfast hotel. Mengapa?,makaroni_panggang_03.jpeg,tau gak kamu yang bikin jatuh cinta dari makaroni panggang?
+post_004,Bugis mandi,edukasi bahan,"Kunci utama membuat bugis mandi (putri mandi) yang lembut, tidak keras saat dingin, dan anti pecah ada pada suhu cairan adonan, teknik mengukus, serta konsistensi unti dan vla santannya ",bugis_mandi_04.jpeg,
+post_005,Carabikang,story hotel,"akhirnya permintaan hotel untuk kue ini berhasil kami penuhi, setelah trial and error yang memakan waktu. Resiko di kamu, kamu jangan!",carabikang_05.jpeg,chef hotel belum tentu bisa bikin!
+post_006,bubur Srintil,story hotel,seorang purchasing hotel nyobain ini dan ketagihan ! ,bubur_srintil_06.jpeg,Kata purchasing hotel ii enak !
+post_007,Putu ayu,edukasi bahan,,,
+post_008,red velvet,story hotel,"Ini adalah menu vendor sebelah, tapi kami bisa bikin kok",,
+post_009,wajik pandan,edukasi bahan,,,
+post_010,serabi solo,story hotel,Sekarang tidak perlu ke solo untuk makan menu ini!,,
+post_011,apem,story hotel,,,
+post_012,sakura,,,,
+post_013,dadar gulung,,,,
+post_014,beef pie,,,,
+post_015,bugis mandi warna,,,,
+post_016,talam ebi,,,,
