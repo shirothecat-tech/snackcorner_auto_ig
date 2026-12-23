@@ -1,18 +1,3 @@
 [
-  {
-    "id": "post_001",
-    "produk": "Eclair Stroberi",
-    "pilar": "story_hotel",
-    "type": "Single Image",
-    "media_id": "18135016078870058",
-    "posted_at_wib": "2026-12-19 17:50:27 WIB"
-  },
-  {
-    "id": "post_002",
-    "produk": "Martabak Mini",
-    "pilar": "edukasi bahan",
-    "type": "Single Image",
-    "media_id": "18112020656576526",
-    "posted_at_wib": "2026-12-20 14:42:01 WIB"
-  }
+  "post_003"
 ]
